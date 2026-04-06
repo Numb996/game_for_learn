@@ -7,6 +7,6 @@
   "devDependencies": {
     "@types/node": "^17.0.25"
   },
-  "name": "oops-framework",
+  "name": "learn-oops-framework",
   "uuid": "c30b28da-749e-479b-bcb6-cecd8d7be9e3"
 }
